@@ -45,11 +45,14 @@ So in sum, use your judgement as to
 * how specific or vague you should be
 * list the kinds of locations are the tools expected to provide
 
-# A Laundry list of Location types
+# A laundry list of location types
 
 When there is a file name associated with the code, that should be given. We will match the tail part of the filename, so drop off folder names unless there could be confusion over files with the same name in different folders.
 
-Within a file there is:
+Within a file there can be:
+
+* contract name
+* function name
 
 * line number
 * line number ranges
