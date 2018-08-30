@@ -32,7 +32,7 @@ in Manticore.
 
 Finally, it should be noted that ther ecould be that there is _no_ location reported. That sometimes happen if the nature of the problem is of a global nature. 
 
-# So what factors go into given locations? 
+# So what factors go into specifying locations? 
 
 Judgement is needed in indicating a location. Clearly if there is no location reported for a tool, you don't give a location. [Or do we want to be explicit about that?]
 
