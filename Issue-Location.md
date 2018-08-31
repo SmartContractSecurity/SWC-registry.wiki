@@ -2,7 +2,7 @@
 
 In order to know if a vulnerability tool has correctly identified a problem, we need to know where the expected problems are located. 
 
-This poses a challeng since there can be a lot of variation in how vulnerability tools report errors: some may give a filename and line number like this: 
+This poses a challenge since there can be a lot of variation in how vulnerability tools report errors: some may give a filename and line number like this: 
 
 ```
 In file: benchmarks/Suhabe/benchmarks/integer_overflow_mapping_sym_1.sol:7
