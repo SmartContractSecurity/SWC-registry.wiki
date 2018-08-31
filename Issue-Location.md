@@ -77,21 +77,14 @@ Finally locations can be marked with
 
 ```yaml
 - location:
-   - line_number: 10  # some vageuness here, presumably intentional
+   - line_number: 10  # some vagueness here, presumably intentional
 ```
-and with an explicit filename: 
-
-```yaml
-- location:
-   - line_number: 10  # some vageuness here, presumably intentional
-```
-
 and with an explicit filename: 
 
 ```yaml
 - location:
    - filename: race_condition.sol
-   - line_number: 10  # some vageuness here, presumably intentional
+   - line_number: 10  # some vagueness here, presumably intentional
 ```
 
 Line number is the absolute line number in the file, not a position relative to a contract or function.  
