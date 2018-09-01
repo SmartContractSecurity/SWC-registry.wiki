@@ -37,7 +37,7 @@ Judgement is needed in indicating a location. Clearly if there is no location re
 
 Using a line number can be vague, but then a little vagueness can be useful if things shift around over time. 
 
-Specifying an EVM bytecode offset is great if the issue is expected to be detected by things that speak bytecode. Some things work at the source-code level only. 
+Specifying an EVM bytecode offset is great if the issue is expected to be detected by things that speak bytecode. Sometimes it might be the _only_ alternative: Some tools work at the EVM bytecode level only. 
 
 It has also been suggested that giving a fragment of source text or EVM bytecode might be easy, provided the strings are unique.
 
