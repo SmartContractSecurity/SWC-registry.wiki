@@ -8,7 +8,8 @@
 ***
 ## Description & Notes:
 - [Docusaurus](https://docusaurus.io/docs/en/doc-markdown) - open source website generation tool. Built using React JS.
-- Branches:   
+- Branches:
+  
 Branches     | Description
 -------------|-------------
 **master**   | SWC docs location
